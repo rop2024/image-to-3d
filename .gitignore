@@ -1,4 +1,3 @@
-@'
 # Python environments
 .venv/
 venv/
@@ -9,16 +8,15 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Generated outputs
-outputs/
+# Local input and generated data
+data/input/
+data/processed/
+data/outputs/
 *.ply
 *.obj
 *.fbx
 *.glb
 *.gltf
-
-# Input images and datasets
-input/
 
 # Model weights
 *.pt
@@ -36,4 +34,3 @@ input/
 # OS files
 .DS_Store
 Thumbs.db
-'@ | Set-Content .gitignore
