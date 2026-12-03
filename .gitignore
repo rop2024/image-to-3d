@@ -1,0 +1,39 @@
+@'
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated outputs
+outputs/
+*.ply
+*.obj
+*.fbx
+*.glb
+*.gltf
+
+# Input images and datasets
+input/
+
+# Model weights
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+'@ | Set-Content .gitignore
